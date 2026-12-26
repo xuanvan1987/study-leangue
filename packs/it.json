@@ -1,0 +1,171 @@
+{
+ "lang": "it-IT",
+ "version": 1,
+ "lessons": [
+  {
+   "title": "Bài 1: Chào hỏi và đồ uống",
+   "words": [
+    [
+     "Ciao",
+     "tiếng Ý",
+     "Xin chào"
+    ],
+    [
+     "Arrivederci",
+     "tiếng Ý",
+     "Tạm biệt"
+    ],
+    [
+     "Grazie",
+     "tiếng Ý",
+     "Cảm ơn"
+    ],
+    [
+     "Scusa",
+     "tiếng Ý",
+     "Xin lỗi"
+    ],
+    [
+     "Sì",
+     "tiếng Ý",
+     "Vâng"
+    ],
+    [
+     "No",
+     "tiếng Ý",
+     "Không"
+    ],
+    [
+     "Per favore",
+     "tiếng Ý",
+     "Làm ơn"
+    ],
+    [
+     "Acqua",
+     "tiếng Ý",
+     "Nước"
+    ],
+    [
+     "Riso",
+     "tiếng Ý",
+     "Cơm, gạo"
+    ],
+    [
+     "Pane",
+     "tiếng Ý",
+     "Bánh mì"
+    ]
+   ]
+  },
+  {
+   "title": "Bài 2: Gia đình, trường lớp",
+   "words": [
+    [
+     "Caffè",
+     "tiếng Ý",
+     "Cà phê"
+    ],
+    [
+     "Tè",
+     "tiếng Ý",
+     "Trà"
+    ],
+    [
+     "Casa",
+     "tiếng Ý",
+     "Nhà"
+    ],
+    [
+     "Scuola",
+     "tiếng Ý",
+     "Trường học"
+    ],
+    [
+     "Libro",
+     "tiếng Ý",
+     "Sách"
+    ],
+    [
+     "Amico",
+     "tiếng Ý",
+     "Bạn bè"
+    ],
+    [
+     "Mamma",
+     "tiếng Ý",
+     "Mẹ"
+    ],
+    [
+     "Papà",
+     "tiếng Ý",
+     "Bố"
+    ],
+    [
+     "Gatto",
+     "tiếng Ý",
+     "Con mèo"
+    ],
+    [
+     "Cane",
+     "tiếng Ý",
+     "Con chó"
+    ]
+   ]
+  },
+  {
+   "title": "Bài 3: Số đếm và hỏi đường",
+   "words": [
+    [
+     "Uno",
+     "tiếng Ý",
+     "Một"
+    ],
+    [
+     "Due",
+     "tiếng Ý",
+     "Hai"
+    ],
+    [
+     "Tre",
+     "tiếng Ý",
+     "Ba"
+    ],
+    [
+     "Quattro",
+     "tiếng Ý",
+     "Bốn"
+    ],
+    [
+     "Cinque",
+     "tiếng Ý",
+     "Năm"
+    ],
+    [
+     "Oggi",
+     "tiếng Ý",
+     "Hôm nay"
+    ],
+    [
+     "Domani",
+     "tiếng Ý",
+     "Ngày mai"
+    ],
+    [
+     "Quanto costa?",
+     "tiếng Ý",
+     "Bao nhiêu tiền?"
+    ],
+    [
+     "Dov'è?",
+     "tiếng Ý",
+     "Ở đâu?"
+    ],
+    [
+     "Non capisco",
+     "tiếng Ý",
+     "Tôi không hiểu"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,171 @@
+{
+ "lang": "ru-RU",
+ "version": 1,
+ "lessons": [
+  {
+   "title": "Bài 1: Chào hỏi và đồ uống",
+   "words": [
+    [
+     "Привет",
+     "privet",
+     "Xin chào"
+    ],
+    [
+     "До свидания",
+     "do svidaniya",
+     "Tạm biệt"
+    ],
+    [
+     "Спасибо",
+     "spasibo",
+     "Cảm ơn"
+    ],
+    [
+     "Извините",
+     "izvinite",
+     "Xin lỗi"
+    ],
+    [
+     "Да",
+     "da",
+     "Vâng"
+    ],
+    [
+     "Нет",
+     "net",
+     "Không"
+    ],
+    [
+     "Пожалуйста",
+     "pozhaluysta",
+     "Làm ơn"
+    ],
+    [
+     "Вода",
+     "voda",
+     "Nước"
+    ],
+    [
+     "Рис",
+     "ris",
+     "Cơm, gạo"
+    ],
+    [
+     "Хлеб",
+     "khleb",
+     "Bánh mì"
+    ]
+   ]
+  },
+  {
+   "title": "Bài 2: Gia đình, trường lớp",
+   "words": [
+    [
+     "Кофе",
+     "kofe",
+     "Cà phê"
+    ],
+    [
+     "Чай",
+     "chay",
+     "Trà"
+    ],
+    [
+     "Дом",
+     "dom",
+     "Nhà"
+    ],
+    [
+     "Школа",
+     "shkola",
+     "Trường học"
+    ],
+    [
+     "Книга",
+     "kniga",
+     "Sách"
+    ],
+    [
+     "Друг",
+     "drug",
+     "Bạn bè"
+    ],
+    [
+     "Мама",
+     "mama",
+     "Mẹ"
+    ],
+    [
+     "Папа",
+     "papa",
+     "Bố"
+    ],
+    [
+     "Кошка",
+     "koshka",
+     "Con mèo"
+    ],
+    [
+     "Собака",
+     "sobaka",
+     "Con chó"
+    ]
+   ]
+  },
+  {
+   "title": "Bài 3: Số đếm và hỏi đường",
+   "words": [
+    [
+     "Один",
+     "odin",
+     "Một"
+    ],
+    [
+     "Два",
+     "dva",
+     "Hai"
+    ],
+    [
+     "Три",
+     "tri",
+     "Ba"
+    ],
+    [
+     "Четыре",
+     "chetyre",
+     "Bốn"
+    ],
+    [
+     "Пять",
+     "pyat'",
+     "Năm"
+    ],
+    [
+     "Сегодня",
+     "segodnya",
+     "Hôm nay"
+    ],
+    [
+     "Завтра",
+     "zavtra",
+     "Ngày mai"
+    ],
+    [
+     "Сколько стоит?",
+     "skol'ko stoit?",
+     "Bao nhiêu tiền?"
+    ],
+    [
+     "Где это?",
+     "gde eto?",
+     "Ở đâu?"
+    ],
+    [
+     "Я не понимаю",
+     "ya ne ponimayu",
+     "Tôi không hiểu"
+    ]
+   ]
+  }
+ ]
+}

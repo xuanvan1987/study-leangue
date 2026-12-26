@@ -1,0 +1,17 @@
+[
+ {
+  "id": "ru",
+  "name": "Tiếng Nga",
+  "version": 1
+ },
+ {
+  "id": "zh",
+  "name": "Tiếng Trung Quốc",
+  "version": 1
+ },
+ {
+  "id": "it",
+  "name": "Tiếng Ý",
+  "version": 1
+ }
+]
