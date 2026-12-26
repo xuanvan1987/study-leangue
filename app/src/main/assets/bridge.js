@@ -2,8 +2,8 @@
   if (!window.Android) return;
   window.SpeechSynthesisUtterance = function (t) { this.text = t; this.rate = 1; this.lang = 'en-US'; };
   Object.defineProperty(window, 'speechSynthesis', { configurable: true, value: {
-    speak: function (u) { Android.speak(String(u.text), Number(u.rate) || 1, u.lang || 'en-US'); },
-    cancel: function () { Android.cancel(); }
+    speak: function (u) { window.__tts = function () { window.__tts = null; if (u.onend) u.onend(); }; Android.speak(String(u.text), Number(u.rate) || 1, u.lang || 'en-US', u.want || '', Number(u.pitch) || 1); },
+    cancel: function () { window.__tts = null; Android.cancel(); }
   }});
   var seq = 0, current = null;
   function Rec() { this.lang = 'en-US'; }

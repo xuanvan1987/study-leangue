@@ -21,11 +21,28 @@ public class MainActivity extends Activity {
     private boolean ttsReady;
     private SpeechRecognizer rec;
     private int session;
+    private ValueCallback<android.net.Uri[]> picker;
+
+    @Override
+    protected void onActivityResult(int req, int res, Intent data) {
+        super.onActivityResult(req, res, data);
+        if (req == 9 && picker != null) {
+            picker.onReceiveValue(WebChromeClient.FileChooserParams.parseResult(res, data));
+            picker = null;
+        }
+    }
 
     @Override
     protected void onCreate(Bundle state) {
         super.onCreate(state);
         tts = new TextToSpeech(this, s -> ttsReady = s == TextToSpeech.SUCCESS);
+        tts.setOnUtteranceProgressListener(new android.speech.tts.UtteranceProgressListener() {
+            public void onStart(String id) {}
+            public void onError(String id) {}
+            public void onDone(String id) {
+                runOnUiThread(() -> web.evaluateJavascript("window.__tts && window.__tts()", null));
+            }
+        });
         web = new WebView(this);
         setContentView(web);
         web.getSettings().setJavaScriptEnabled(true);
@@ -38,7 +55,16 @@ public class MainActivity extends Activity {
                 return loader.shouldInterceptRequest(r.getUrl());
             }
         });
-        web.setWebChromeClient(new WebChromeClient());
+        web.setWebChromeClient(new WebChromeClient() {
+            @Override
+            public boolean onShowFileChooser(WebView v, ValueCallback<android.net.Uri[]> cb, FileChooserParams p) {
+                if (picker != null) picker.onReceiveValue(null);
+                picker = cb;
+                try { startActivityForResult(p.createIntent(), 9); }
+                catch (Exception e) { picker = null; return false; }
+                return true;
+            }
+        });
         web.addJavascriptInterface(new Bridge(), "Android");
         web.loadUrl("https://appassets.androidplatform.net/assets/index.html");
         askPermissions();
@@ -112,7 +138,7 @@ public class MainActivity extends Activity {
                 runOnUiThread(() -> requestPermissions(new String[]{Manifest.permission.POST_NOTIFICATIONS}, 3));
         }
         @JavascriptInterface
-        public void speak(String text, float rate, String lang) {
+        public void speak(String text, float rate, String lang, String want, float pitch) {
             runOnUiThread(() -> {
                 if (!ttsReady) return;
                 if (tts.setLanguage(Locale.forLanguageTag(lang)) < 0) {
@@ -121,6 +147,14 @@ public class MainActivity extends Activity {
                     return;
                 }
                 tts.setSpeechRate(rate);
+                android.speech.tts.Voice found = null;
+                Set<android.speech.tts.Voice> all = tts.getVoices();
+                if (all != null) for (String w : want.split(",")) {
+                    for (android.speech.tts.Voice v : all)
+                        if (found == null && !w.isEmpty() && v.getName().startsWith(w) && !v.isNetworkConnectionRequired()) found = v;
+                }
+                if (found != null) tts.setVoice(found);
+                tts.setPitch(found != null ? 1f : pitch);
                 tts.speak(text, TextToSpeech.QUEUE_FLUSH, null, "w");
             });
         }
